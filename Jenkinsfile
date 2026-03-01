@@ -18,7 +18,7 @@ pipeline {
         stage('check') {
             steps {
                 git branch: 'main',
-                    url: 'https://github.com/suwaiphyoe-beatriz/TemConverter.git'
+                    url: 'https://github.com/suwaiphyoe-beatriz/Tem-Converter.git'
             }
         }
 
